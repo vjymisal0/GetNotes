@@ -1,0 +1,14 @@
+name: Deploy
+
+on:
+  push:
+    branches: [main]
+
+jobs:
+  deploy:
+    uses: vjymisal0/deploy-pipeline/.github/workflows/reusable-deploy.yml@main
+    with:
+      name: getnotes
+      type: pages
+      distDir: .
+    secrets: inherit
