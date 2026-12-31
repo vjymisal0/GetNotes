@@ -4,8 +4,15 @@ on:
   push:
     branches: [main]
 
+permissions:
+  contents: read
+
 jobs:
+  check:
+    uses: ./.github/workflows/ci.yml
+
   deploy:
+    needs: check
     uses: vjymisal0/deploy-pipeline/.github/workflows/reusable-deploy.yml@main
     with:
       name: getnotes
