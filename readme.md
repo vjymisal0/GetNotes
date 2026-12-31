@@ -15,6 +15,17 @@
   <li>Open index.html in your browser</li>
 </ul>
 <hr>
+<p>How to test (Node 24 or newer, nothing to install):</p>
+<ul>
+  <li><code>node --test "test/*.test.js"</code></li>
+</ul>
+<hr>
+<p>How it deploys:</p>
+<ul>
+  <li>A push to main runs the tests, then publishes the folder to Cloudflare Pages. A failing test stops it.</li>
+  <li>GitHub Pages also publishes main on its own, without waiting for the tests.</li>
+</ul>
+<hr>
 <p>Contributions:</p>
 <ul>
   <li>Contributions are welcome</li>
@@ -36,7 +47,7 @@
 <img src="./ss/getnotes1.png" alt="Get Notes" width="100%">
 <hr>
 <p>Live Preview:</p>
-<a href="https://vjymisal0.github.io/GetNotes" target="__blank">Get Notes</a>
+<a href="https://getnotes.vijaymisal.tech/" target="__blank">Get Notes</a>
 <hr>
 <p>Issues:</p>
 <ul>
